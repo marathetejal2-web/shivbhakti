@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>@shivbhakti-d7x | Subscribe on YouTube</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel, Inter & Noto Sans Devanagari for crisp Sanskrit text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Cinzel', 'serif'],
+                        sanskrit: ['Noto Sans Devanagari', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        cosmos: {
+                            950: '#030510',
+                            900: '#090f26',
+                            850: '#10183a',
+                        },
+                        saffron: {
+                            400: '#fb923c',
+                            500: '#f97316',
+                            600: '#ea580c',
+                        },
+                        gold: {
+                            200: '#fef08a',
+                            300: '#fde047',
+                            400: '#facc15',
+                            500: '#eab308',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Divine Midnight Cosmos Radial Gradient Background */
+        body {
+            background: radial-gradient(circle at 50% 25%, #161d42 0%, #090e24 45%, #040510 78%, #020208 100%);
+            min-height: 100dvh;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Slowly Rotating Sacred Geometry Aura Rings */
+        @keyframes spin-slow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        @keyframes spin-reverse-slow {
+            from { transform: rotate(360deg); }
+            to { transform: rotate(0deg); }
+        }
+        .animate-spin-slow {
+            animation: spin-slow 48s linear infinite;
+        }
+        .animate-spin-reverse-slow {
+            animation: spin-reverse-slow 36s linear infinite;
+        }
+
+        /* Gentle Breathing Halo Effect */
+        @keyframes halo-breathe {
+            0%, 100% {
+                opacity: 0.45;
+                transform: scale(0.95);
+            }
+            50% {
+                opacity: 0.85;
+                transform: scale(1.08);
+            }
+        }
+        .animate-halo-breathe {
+            animation: halo-breathe 4.5s ease-in-out infinite;
+        }
+
+        /* Subtle Floating Emblem */
+        @keyframes float-gentle {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-5px); }
+        }
+        .animate-float-gentle {
+            animation: float-gentle 5.5s ease-in-out infinite;
+        }
+
+        /* Periodic Shimmer Sweep on Subscribe CTA */
+        .shimmer-btn {
+            position: relative;
+            overflow: hidden;
+        }
+        .shimmer-btn::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -120%;
+            width: 65%;
+            height: 100%;
+            background: linear-gradient(
+                105deg,
+                rgba(255, 255, 255, 0) 0%,
+                rgba(255, 255, 255, 0.28) 50%,
+                rgba(255, 255, 255, 0) 100%
+            );
+            transform: skewX(-20deg);
+            animation: shimmer-sweep 3.8s ease-in-out infinite;
+        }
+        @keyframes shimmer-sweep {
+            0% { left: -120%; }
+            45%, 100% { left: 160%; }
+        }
+
+        /* Frosted Glass Card with Subtle Golden Shimmer Border */
+        .glass-card {
+            background: linear-gradient(145deg, rgba(16, 23, 52, 0.68) 0%, rgba(8, 11, 28, 0.82) 100%);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(250, 204, 21, 0.28);
+            box-shadow:
+                0 25px 60px -15px rgba(0, 0, 0, 0.75),
+                0 0 40px rgba(249, 115, 22, 0.12),
+                inset 0 1px 1px rgba(254, 240, 138, 0.22),
+                inset 0 -1px 1px rgba(234, 88, 12, 0.12);
+        }
+
+        /* Subtle Top Gold Line Gradient */
+        .gold-divider {
+            background: linear-gradient(90deg, transparent 0%, rgba(250, 204, 21, 0.75) 50%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="text-white font-sans antialiased flex items-center justify-center p-4 sm:p-6 relative overflow-x-hidden">
+
+    <!-- Ambient Cosmic Glows -->
+    <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+        <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[32rem] h-[32rem] rounded-full bg-saffron-500/15 blur-[110px]"></div>
+        <div class="absolute bottom-0 right-1/2 translate-x-1/2 w-[26rem] h-[26rem] rounded-full bg-purple-900/25 blur-[120px]"></div>
+        <div class="absolute top-1/3 -left-24 w-[20rem] h-[20rem] rounded-full bg-gold-500/10 blur-[100px]"></div>
+    </div>
+
+    <!-- Lightweight Floating Golden Dust / Ember Particles Canvas -->
+    <canvas id="emberCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
+
+    <!-- Main Mobile-First Centerpiece Card -->
+    <main class="glass-card relative z-10 w-full max-w-[400px] rounded-[2rem] p-6 sm:p-8 text-center">
+
+        <!-- Top Sacred Divider -->
+        <div class="gold-divider w-20 h-[2px] mx-auto rounded-full mb-5 opacity-80"></div>
+
+        <!-- Top Glowing Pill Badge -->
+        <div class="mb-6">
+            <span class="font-sanskrit inline-flex items-center gap-1.5 px-3.5 py-1.5 text-[11px] sm:text-xs font-medium tracking-wider text-gold-200 bg-gradient-to-r from-saffron-500/15 via-gold-400/15 to-saffron-500/15 border border-gold-400/35 rounded-full shadow-[0_0_20px_rgba(250,204,21,0.18)]">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-300 shadow-[0_0_8px_#fde047] animate-pulse"></span>
+                ॐ नमः शिवाय • Har Har Mahadev
+            </span>
+        </div>
+
+        <!-- Central Sacred Emblem with Rotating Mandala Aura Rings -->
+        <div class="relative flex items-center justify-center w-36 h-36 sm:w-40 sm:h-40 mx-auto mb-5">
+            <!-- Rotating Outer Sacred Geometric Ring -->
+            <svg class="absolute inset-0 w-full h-full animate-spin-slow opacity-35 pointer-events-none" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+                <circle cx="100" cy="100" r="94" stroke="url(#goldRingGrad)" stroke-width="1" stroke-dasharray="6 6"/>
+                <circle cx="100" cy="100" r="82" stroke="url(#goldRingGrad)" stroke-width="0.75"/>
+                <!-- Subtle Lotus / Compass Points -->
+                <path d="M100 2 L106 16 L100 12 L94 16 Z" fill="#fde047"/>
+                <path d="M100 198 L106 184 L100 188 L94 184 Z" fill="#fde047"/>
+                <path d="M2 100 L16 94 L12 100 L16 106 Z" fill="#fde047"/>
+                <path d="M198 100 L184 94 L188 100 L184 106 Z" fill="#fde047"/>
+                <defs>
+                    <linearGradient id="goldRingGrad" x1="0" y1="0" x2="200" y2="200">
+                        <stop offset="0%" stop-color="#fde047"/>
+                        <stop offset="50%" stop-color="#f97316"/>
+                        <stop offset="100%" stop-color="#facc15"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+
+            <!-- Counter-Rotating Inner Sacred Diamond/Circle Aura -->
+            <svg class="absolute w-[80%] h-[80%] animate-spin-reverse-slow opacity-30 pointer-events-none" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+                <rect x="28" y="28" width="104" height="104" rx="2" stroke="#facc15" stroke-width="0.8" transform="rotate(45 80 80)"/>
+                <rect x="28" y="28" width="104" height="104" rx="2" stroke="#fb923c" stroke-width="0.8"/>
+            </svg>
+
+            <!-- Breathing Golden Halo Glow -->
+            <div class="absolute w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-gradient-to-tr from-saffron-600/50 via-gold-400/45 to-amber-300/40 blur-xl animate-halo-breathe"></div>
+
+            <!-- Glowing Circular Avatar Container -->
+            <div class="relative animate-float-gentle w-24 h-24 sm:w-[6.5rem] sm:h-[6.5rem] rounded-full bg-gradient-to-b from-cosmos-850 via-cosmos-900 to-cosmos-950 border-2 border-gold-400/65 shadow-[0_0_25px_rgba(250,204,21,0.3),inset_0_2px_12px_rgba(251,146,60,0.28)] flex flex-col items-center justify-center">
+                <!-- Crisp Gold SVG Trishul Crown Motif -->
+                <svg class="w-6 h-6 -mb-1 text-gold-300 drop-shadow-[0_0_6px_rgba(253,224,71,0.6)]" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <!-- Center Spear -->
+                    <path d="M32 6 V56"/>
+                    <path d="M27 14 L32 5 L37 14"/>
+                    <!-- Left & Right Prongs -->
+                    <path d="M16 14 C16 28 24 31 32 31 C40 31 48 28 48 14"/>
+                    <path d="M13 18 L16 12 L20 18"/>
+                    <path d="M44 18 L48 12 L51 18"/>
+                    <!-- Subtle Tripundra Lines / Crossbar -->
+                    <path d="M26 37 H38" stroke-width="2.5"/>
+                </svg>
+                <!-- Glowing Sacred Om Symbol -->
+                <span class="font-sanskrit text-4xl sm:text-[2.6rem] leading-none font-semibold bg-gradient-to-b from-gold-200 via-gold-400 to-saffron-500 bg-clip-text text-transparent select-none drop-shadow-[0_0_12px_rgba(250,204,21,0.5)]" aria-hidden="true">ॐ</span>
+            </div>
+        </div>
+
+        <!-- Channel Handle -->
+        <h1 class="font-display text-2xl sm:text-[1.75rem] font-bold tracking-wider bg-gradient-to-b from-white via-gold-200 to-gold-400 bg-clip-text text-transparent drop-shadow-sm mb-3">
+            @shivbhakti-d7x
+        </h1>
+
+        <!-- Exact Support Message -->
+        <p class="text-slate-200/95 text-[15px] sm:text-base leading-relaxed max-w-[290px] mx-auto mb-7 font-normal">
+            Love Mahadev? Join our growing family—subscribe and show your support! 🔔
+        </p>
+
+        <!-- Action Buttons Stack -->
+        <div class="flex flex-col gap-3">
+            <!-- Primary CTA: YouTube Red/Crimson to Warm Orange-Red with Shimmer Sweep -->
+            <a
+                href="https://youtube.com/@shivbhakti-d7x?si=AetaYNKcT6f7AsS4"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="shimmer-btn group w-full inline-flex items-center justify-center gap-3 px-6 py-4 rounded-2xl bg-gradient-to-r from-[#dc2626] via-[#ef4444] to-[#f97316] text-white font-semibold text-base sm:text-[17px] tracking-wide shadow-[0_10px_28px_-6px_rgba(239,68,68,0.6),0_0_0_1px_rgba(254,240,138,0.3)] hover:shadow-[0_14px_34px_-6px_rgba(249,115,22,0.75)] hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] transition-all duration-200"
+            >
+                <!-- White YouTube Play Icon -->
+                <svg class="w-6 h-6 shrink-0 text-white drop-shadow-sm transition-transform duration-200 group-hover:scale-110" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                </svg>
+                <span>Subscribe on YouTube</span>
+            </a>
+
+            <!-- Secondary Minimal Glass Button: Copy Channel Link -->
+            <button
+                type="button"
+                id="copyBtn"
+                onclick="copyChannelLink()"
+                class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-white/[0.05] hover:bg-white/[0.1] backdrop-blur-md text-gold-200 font-medium text-sm sm:text-[15px] border border-gold-300/25 hover:border-gold-300/50 active:scale-[0.98] transition-all duration-200"
+            >
+                <svg id="copyIcon" class="w-4 h-4 shrink-0 text-gold-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="copyBtnText">Copy Channel Link</span>
+            </button>
+        </div>
+
+        <!-- Inline Toast Notification -->
+        <div
+            id="toastMessage"
+            role="status"
+            aria-live="polite"
+            class="mt-3.5 h-8 flex items-center justify-center opacity-0 translate-y-1 pointer-events-none transition-all duration-300"
+        >
+            <span class="px-3.5 py-1 rounded-full text-xs font-medium bg-emerald-500/15 text-emerald-300 border border-emerald-400/30 shadow-sm">
+                Link Copied! ✓ Ready to share 🙏
+            </span>
+        </div>
+
+        <!-- Subtle Footer -->
+        <footer class="mt-3 pt-4 border-t border-gold-300/15">
+            <p class="text-xs text-slate-400 tracking-wide">
+                Thank you for your love &amp; support 🙏
+            </p>
+        </footer>
+    </main>
+
+    <!-- Hidden Input for Reliable Mobile/iFrame Clipboard Copy -->
+    <textarea id="channelUrlInput" class="sr-only" aria-hidden="true" readonly>https://youtube.com/@shivbhakti-d7x?si=AetaYNKcT6f7AsS4</textarea>
+
+    <script>
+        /**
+         * Lightweight HTML5 Canvas: Floating Golden Dust / Ember Particles
+         */
+        (function initEmbers() {
+            const canvas = document.getElementById('emberCanvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            let width = 0;
+            let height = 0;
+            let particles = [];
+
+            // Responsive canvas sizing
+            function resize() {
+                width = canvas.width = window.innerWidth;
+                height = canvas.height = window.innerHeight;
+            }
+            resize();
+            window.addEventListener('resize', resize);
+
+            // Create soft golden/saffron drifting embers
+            const PARTICLE_COUNT = 38;
+            function createParticle(randomY = false) {
+                const isGold = Math.random() > 0.35;
+                return {
+                    x: Math.random() * width,
+                    y: randomY ? Math.random() * height : height + Math.random() * 40,
+                    radius: Math.random() * 2.2 + 0.6,
+                    speedY: Math.random() * 0.45 + 0.18,
+                    speedX: (Math.random() - 0.5) * 0.25,
+                    opacity: Math.random() * 0.55 + 0.15,
+                    color: isGold ? '253, 224, 71' : '251, 146, 60',
+                    twinklePhase: Math.random() * Math.PI * 2,
+                    twinkleSpeed: Math.random() * 0.02 + 0.008
+                };
+            }
+
+            for (let i = 0; i < PARTICLE_COUNT; i++) {
+                particles.push(createParticle(true));
+            }
+
+            function animate() {
+                ctx.clearRect(0, 0, width, height);
+
+                for (let i = 0; i < particles.length; i++) {
+                    const p = particles[i];
+                    p.y -= p.speedY;
+                    p.x += p.speedX + Math.sin(p.twinklePhase) * 0.12;
+                    p.twinklePhase += p.twinkleSpeed;
+
+                    // Soft breathing opacity
+                    const currentAlpha = p.opacity * (0.65 + 0.35 * Math.sin(p.twinklePhase));
+
+                    // Soft radial glow per ember
+                    const grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.radius * 3.5);
+                    grad.addColorStop(0, `rgba(${p.color}, ${currentAlpha})`);
+                    grad.addColorStop(1, `rgba(${p.color}, 0)`);
+
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.radius * 3.5, 0, Math.PI * 2);
+                    ctx.fillStyle = grad;
+                    ctx.fill();
+
+                    // Respawn at bottom when drifted past top
+                    if (p.y < -20 || p.x < -20 || p.x > width + 20) {
+                        particles[i] = createParticle(false);
+                    }
+                }
+                requestAnimationFrame(animate);
+            }
+
+            // Start animation after load
+            window.addEventListener('load', () => {
+                animate();
+            });
+        })();
+
+        /**
+         * Copies the YouTube channel URL reliably across Instagram's in-app browser
+         */
+        let feedbackTimer;
+        function copyChannelLink() {
+            const urlInput = document.getElementById('channelUrlInput');
+            const copyBtnText = document.getElementById('copyBtnText');
+            const copyIcon = document.getElementById('copyIcon');
+            const toastMessage = document.getElementById('toastMessage');
+
+            try {
+                urlInput.select();
+                urlInput.setSelectionRange(0, 99999);
+                const successful = document.execCommand('copy');
+
+                if (window.getSelection) {
+                    window.getSelection().removeAllRanges();
+                }
+
+                if (successful) {
+                    showCopyFeedback(copyBtnText, copyIcon, toastMessage, 'Link Copied! ✓');
+                } else {
+                    showCopyFeedback(copyBtnText, copyIcon, toastMessage, 'Tap & Hold to Copy');
+                }
+            } catch (err) {
+                console.error('Copy failed:', err);
+                showCopyFeedback(copyBtnText, copyIcon, toastMessage, 'Tap & Hold to Copy');
+            }
+        }
+
+        function showCopyFeedback(btnTextEl, iconEl, toastEl, msg) {
+            clearTimeout(feedbackTimer);
+            const originalText = 'Copy Channel Link';
+
+            btnTextEl.textContent = msg;
+            iconEl.classList.add('text-emerald-300');
+            iconEl.classList.remove('text-gold-300');
+            toastEl.classList.remove('opacity-0', 'translate-y-1');
+            toastEl.classList.add('opacity-100', 'translate-y-0');
+
+            feedbackTimer = setTimeout(() => {
+                btnTextEl.textContent = originalText;
+                iconEl.classList.remove('text-emerald-300');
+                iconEl.classList.add('text-gold-300');
+                toastEl.classList.remove('opacity-100', 'translate-y-0');
+                toastEl.classList.add('opacity-0', 'translate-y-1');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
